@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queiroz Pequenos Reparos | Agendamento Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #0056b3 0%, #00aaff 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-700">QUEIROZ <span class="text-gray-600 text-lg font-light">Reparos</span></h1>
+            <div class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                <a href="#servicos" class="hover:text-blue-600">Serviços</a>
+                <a href="#agendar" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Agendar Agora</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="gradient-bg text-white py-20 px-6 text-center">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Sua casa em boas mãos.</h2>
+        <p class="text-xl mb-8 opacity-90">Agende pequenos reparos com a confiança da Queiroz.</p>
+        
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 text-gray-800">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                    <label class="block text-left text-sm font-semibold mb-1">O que você precisa?</label>
+                    <select class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-blue-500">
+                        <option>Elétrica (Tomadas, Chuveiro)</option>
+                        <option>Hidráulica (Vazamentos, Torneiras)</option>
+                        <option>Montagem de Móveis</option>
+                        <option>Pintura de Detalhes</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-left text-sm font-semibold mb-1">Seu CEP</label>
+                    <input type="text" placeholder="00000-000" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="flex items-end">
+                    <button onclick="window.location.href='#agendar'" class="w-full bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition shadow-lg">
+                        VER PREÇOS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicos" class="py-16 container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold mb-12">Por que a Queiroz Pequenos Reparos?</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-6">
+                <i class="fas fa-shield-alt text-4xl text-blue-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Segurança</h4>
+                <p class="text-gray-600">Profissional próprio e identificado. Sem surpresas com desconhecidos.</p>
+            </div>
+            <div class="p-6">
+                <i class="fas fa-clock text-4xl text-blue-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Pontualidade</h4>
+                <p class="text-gray-600">Agendamento com hora marcada que respeita sua rotina.</p>
+            </div>
+            <div class="p-6">
+                <i class="fas fa-star text-4xl text-blue-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Qualidade</h4>
+                <p class="text-gray-600">Ferramental completo e acabamento impecável em cada serviço.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="agendar" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-4">Pronto para resolver seus problemas?</h3>
+            <p class="mb-8 text-gray-600">Clique no botão abaixo para falar direto no WhatsApp e confirmar seu horário.</p>
+            <a href="https://wa.me/SEUNUMEROAQUI" class="inline-flex items-center bg-green-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-green-600 transition shadow-xl">
+                <i class="fab fa-whatsapp mr-2 text-2xl"></i> AGENDAR PELO WHATSAPP
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <p>&copy; 2024 Queiroz Pequenos Reparos - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
